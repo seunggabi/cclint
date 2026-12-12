@@ -46,6 +46,12 @@ npx @seunggabi/cclint "커밋 메시지 잘 작성해줘"
 curl -fsSL https://raw.githubusercontent.com/seunggabi/cclint/main/install.sh | bash
 ```
 
+설치가 끝나면 GitHub 저장소에 별을 눌러 드릴지 딱 한 번만 물어봅니다. 기본값은 "아니오"이고, `y`를 입력했을 때만 `gh`로 별을 누릅니다. 이미 별을 누른 분께는 묻지 않으며, 입력할 터미널이 없으면 아무것도 하지 않습니다. 묻고 싶지 않다면 `CCLINT_NO_STAR=1`을 설정하세요.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/seunggabi/cclint/main/install.sh | CCLINT_NO_STAR=1 bash
+```
+
 ---
 
 ## 빠른 시작

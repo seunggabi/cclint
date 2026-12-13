@@ -1,5 +1,10 @@
 # CcLint
 
+> **보관됨(archived, 2026-12-13).** 더 이상 관리하지 않습니다.
+> 요청 문장만 보고 모호성을 검사하는 방식은, 코딩 에이전트가 저장소 이력·CLAUDE.md·메모리를 읽고 빈칸을 스스로 채우게 되면서 쓸모가 줄었습니다.
+> 문장만으로는 맥락이 이미 정한 것을 "빠졌다"고 잘못 잡고, 정말 빠진 것은 보지 못합니다.
+> 같은 결과를 얻으려면 요청마다 검사하기보다 CLAUDE.md·메모리 같은 기본값 파일에 규칙을 적어 두는 편이 낫습니다.
+
 **AI 커맨드를 위한 Linter — 모호성을 검출하고 결정론성을 높인다.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
